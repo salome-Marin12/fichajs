@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Académica – Juan José Rodríguez Saldarriaga</title>
+
+    <style>
+        :root {
+            --azul: #3b82f6;
+            --azulOsc: #1e3a8a;
+            --borde: #d1d5db;
+            --fondo: #f3f4f6;
+            --text: #1f2937;
+            --muted: #6b7280;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: var(--fondo);
+            margin: 0;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+            background: #fff;
+            padding: 25px 28px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            color: var(--text);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--azul), var(--azulOsc));
+            padding: 20px;
+            border-radius: 14px;
+            color: white;
+            margin-bottom: 22px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+            line-height: 1.2;
+        }
+
+        .row {
+            border-top: 1px solid var(--borde);
+            padding: 10px 0;
+        }
+
+        .lbl {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .val {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: right;
+            margin-top: 12px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="header">
+            <h1>Juan José Rodríguez<br>Saldarriaga</h1>
+        </div>
+
+        <div class="body">
+
+            <div class="row">
+                <span class="lbl">Ficha académica</span><br>
+                <span class="val">Identificación: 1091202345</span>
+            </div>
+
+            <div class="row">
+                <span class="lbl">Facultad</span><br>
+                <span class="val">Marketing Digital y Comunicación Estratégica</span>
+            </div>
+
+            <div class="row">
+                <span class="lbl">Semestre</span><br>
+                <span class="val">VI</span>
+            </div>
+
+            <div class="row">
+                <span class="lbl">Tipo de sangre</span><br>
+                <span class="val">O+</span>
+            </div>
+
+            <div class="row">
+                <span class="lbl">EPS</span><br>
+                <span class="val">SURA</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            Última actualización: Oct 24, 2025
+        </div>
+
+    </div>
+
+</body>
+</html>
